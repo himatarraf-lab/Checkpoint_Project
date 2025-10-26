@@ -1,0 +1,830 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+
+
+body {
+    font-family: "Inter", sans-serif;
+}
+
+
+
+main {
+    display: flex;
+}
+
+aside {
+    width: 256px;
+    height: 729.2px;
+    background-color: #fafafa;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.02) 0px 1px 3px 0px, rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+
+}
+
+aside .container {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    width: 100%;
+    height: 729.2px;
+    background-color: #fafafa;
+}
+
+aside .container .header {
+    padding: 24px 24px 24px 24px;
+
+}
+
+aside .container .header h1 {
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 45px;
+    color: #0a0a0a;
+    text-transform: capitalize;
+    padding: 0 12px;
+}
+
+
+aside .container ul {
+    display: flex;
+    flex-direction: column;
+    border-top: 2px solid #ddd;
+    padding: 24px 24px 0.8px 24px;
+
+}
+
+aside .container ul li {
+    list-style: none;
+    margin-top: 12px;
+}
+
+aside .container ul li div {
+    display: flex;
+    align-items: center;
+    width: 223.2px;
+    gap: 12px;
+    border-radius: 8px;
+    padding: 8px 12px;
+    transition: 0.3;
+    cursor: pointer;
+
+}
+
+
+
+aside .container ul li div:hover {
+    background-color: #eee;
+}
+
+aside .container ul li div i {
+    font-size: 20px;
+}
+
+aside .container ul li div span {
+    text-transform: capitalize;
+    font-weight: 400;
+    line-height: 24px;
+}
+
+
+
+
+/* start hero section */
+
+section {
+    height: 100vh;
+    background-color: #eee;
+    width: calc(100% - 256px);
+    padding: 20px;
+}
+
+
+
+section .container {
+    display: flex;
+    flex-direction: column;
+    gap: 44px;
+
+}
+
+section .container nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+
+}
+
+section .container nav .left_nav {
+    display: flex;
+    align-items: center;
+    text-transform: capitalize;
+    gap: 12px;
+
+}
+
+section .container nav .left_nav i {
+    font-size: 20px;
+    color: #fff;
+    background: linear-gradient(#5eb1ef, #0090ff);
+    padding: 10px 20px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* right nav */
+section .container nav .right_nav {
+    background-color: #22c55e;
+    cursor: pointer;
+    border-radius: 6px;
+    position: relative;
+    padding: 8px 20px;
+    color: #fff;
+    transition: 0.3s;
+
+}
+
+section .container nav .right_nav i {
+    position: absolute;
+    top: 10px;
+    left: 12px;
+    font-size: 15px;
+}
+
+section .container nav .right_nav button {
+    border: transparent;
+    background-color: transparent;
+    padding-left: 15px;
+    color: #fff;
+    text-transform: capitalize;
+    font-size: 14px;
+    font-weight: 500;
+    line-height: 20px;
+    z-index: 1;
+    cursor: pointer;
+
+}
+
+section .container nav .right_nav:hover {
+    filter: brightness(0.9);
+}
+
+
+
+/* start today's progress */
+
+section .container .progress_rate {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    padding: 16.8px;
+    border-radius: 8px;
+    border: 2px solid #ddd;
+}
+
+section .container .progress_rate .today_progress {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+section .container .progress_rate .today_progress p {
+    font-weight: 400;
+    font-size: 16px;
+    text-transform: capitalize;
+    line-height: 24px;
+}
+
+section .container .progress_rate .today_progress p:nth-of-type(1) {
+    opacity: 0.8;
+    font-weight: 400;
+}
+
+section .container .progress_rate .today_progress p:nth-of-type(2) {
+    font-weight: 600;
+}
+
+section .container .progress_rate div:nth-of-type(2) {
+    width: 100%;
+    height: 8px;
+    background-color: #ccc;
+    border-radius: 1234445px;
+    position: relative;
+
+}
+
+section .container .progress_rate div:nth-of-type(2) div {
+
+    width: 20%;
+    height: 100%;
+    /* background-color: red; */
+
+}
+
+section .container .progress_rate div:nth-of-type(2)::after {
+    content: '';
+    position: absolute;
+    width: 25%;
+    height: 100%;
+    background-color: #000;
+    top: 0;
+    height: 0;
+}
+
+
+
+
+
+/* start main tasks */
+
+section .container .main_tasks {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+section .container .main_tasks .card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    border: 0.8px solid #ccc;
+    padding: 16px;
+    border-radius: 8px;
+    background-color: rgb(246, 246, 255);
+}
+
+section .container .main_tasks .card>div {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+section .container .main_tasks .card>div input {
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+
+}
+
+
+section .container .main_tasks .card>div>div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+section .container .main_tasks .card>div>div h1 {
+    text-transform: capitalize;
+    font-weight: 400;
+    font-size: 16px;
+}
+
+section .container .main_tasks .card>div>div h1.active {
+    text-decoration: line-through;
+}
+
+
+section .container .main_tasks .card>div>div>div {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+
+
+section .container .main_tasks .card>div>div>div div {
+    display: flex;
+    align-items: center;
+    color: #de2525;
+    gap: 8px;
+    font-size: 15px;
+}
+
+section .container .main_tasks .card .fa-star {
+    cursor: pointer;
+    font-size: 17px;
+}
+
+section .container .main_tasks .card .fa-star.marked {
+    font-weight: 600;
+    font-size: 19px;
+    color: orange;
+}
+
+/* end main tasks */
+
+
+/* show and hide of other sections by none and flex */
+
+section:nth-of-type(2) {
+    display: none;
+    /* background-color: yellowgreen; */
+}
+
+section:nth-of-type(3) {
+    display: none;
+    /* background-color: teal; */
+}
+
+section:nth-of-type(4) {
+    display: none;
+    /* background-color: orange; */
+}
+
+
+
+/* end hero section */
+
+
+
+/* start main add  */
+
+
+.all_content {
+    padding: 24px;
+    overflow: auto;
+    /* width: 500px; */
+    background-color: rgb(196, 235, 222);
+    position: fixed;
+    /* top: 200%;
+    left: 50%; */
+    z-index: 1;
+
+    transform: translate(-50%, -50%);
+    border-radius: 8px;
+    height: 0;
+    transition: 0.3s;
+    top: 50%;
+    left: 50%;
+    width: 0;
+    overflow: hidden;
+    opacity: 0;
+}
+
+.all_content.show {
+
+    /* pop up from down and stop in the middel of the screen  */
+    /* top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%) ; */
+
+    width: 500px;
+    height: 610.2px;
+
+    overflow: auto;
+    opacity: 1;
+
+}
+
+.all_content::-webkit-scrollbar {
+    width: 5px;
+    background-color: #a3a3a3;
+
+}
+
+.all_content::-webkit-scrollbar-thumb {
+    background-color: #ebb0b0;
+    border-radius: 100px;
+
+}
+
+.all_content main {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+.all_content main .header {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.all_content main .header div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+}
+
+.all_content main .header div h1 {
+    text-transform: capitalize;
+
+}
+
+.all_content main .header div i {
+    opacity: 0.9;
+    cursor: pointer;
+
+}
+
+.all_content main .header p {
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 20px;
+    opacity: 0.9;
+}
+
+.all_content main form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 40px;
+
+}
+
+.all_content main form .main_content {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+
+
+
+/*  */
+.all_content main form .main_content .title {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.all_content main form .main_content .title div {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.all_content main form .main_content .title div p {
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+}
+
+.all_content main form .main_content .title div i {
+    font-size: 12px;
+    color: rgb(247, 5, 5);
+
+}
+
+.all_content main form .main_content .title input {
+    width: 100%;
+    height: 36px;
+    padding: 4px 12px;
+    font-size: 13px;
+    text-transform: capitalize;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+.all_content main form .main_content .title input:focus {
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+
+.all_content main form .main_content .title>p,
+.all_content main form .date p:nth-of-type(2) {
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 24px;
+    opacity: 0.9;
+}
+
+/*  */
+
+
+
+/*  */
+.all_content main form .description {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+
+}
+
+.all_content main form .description p {
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+}
+
+.all_content main form .description input {
+    height: 67px;
+    padding: 8px 12px;
+    border-radius: 6px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+
+
+}
+
+.all_content main form .description input:focus {
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+
+/*  */
+
+
+
+.all_content main form .date {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.all_content main form .date p:nth-of-type(1),
+.all_content main form .priority p,
+.status p {
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 14px;
+}
+
+.all_content main form .date input {
+    height: 41px;
+    padding: 0 12px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+    transition: 0.3s;
+}
+
+.all_content main form .date input:focus {
+    box-shadow: rgba(9, 30, 66, 0.25) 0px 4px 8px -2px, rgba(9, 30, 66, 0.08) 0px 0px 0px 1px;
+}
+
+.all_content main form .date p:nth-of-type(2) {
+    /* multi selector in the above */
+}
+
+/*  */
+
+
+
+/* priorities */
+
+.all_content main form .priority {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.all_content main form .priority p {
+    /* multi selector in the above */
+}
+
+.all_content main form .priority .prioriteis_btns {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+    width: 100%;
+    background-color: #f5f5f5;
+    padding: 4px;
+    border-radius: 8px;
+}
+
+
+
+.all_content main form .main_content .priority .prioriteis_btns>button {
+    /* background-color: #f8e9c4; */
+    padding: 12px 20px;
+    flex: 1;
+    cursor: pointer;
+    border: none;
+    outline: none;
+    border-radius: 12px;
+    transition: 0.3s;
+
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(1):hover {
+    background-color: rgba(148, 241, 148, 0.79);
+
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(2):hover {
+    background-color: transparent;
+    background-color: #f8e9c4;
+
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(3):hover {
+    background-color: transparent;
+    background-color: rgba(251, 163, 163, 0.792);
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(1).add {
+    background-color: rgba(148, 241, 148, 0.79);
+
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(2).add {
+    background-color: transparent;
+    background-color: #f8e9c4;
+
+}
+
+.all_content main form .main_content .priority .prioriteis_btns>button:nth-of-type(3).add {
+    background-color: transparent;
+    background-color: rgba(251, 163, 163, 0.792);
+}
+
+
+/* status */
+
+
+.status {
+    display: flex;
+    flex-direction: column;
+
+    gap: 8px;
+}
+
+.status p {
+    /* above */
+}
+
+.status>div {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.status select {
+    width: inherit;
+    height: 36px;
+    border-radius: 6px;
+    padding: 0 12px;
+    border: none;
+    outline: none;
+    color: #000;
+
+    font-family: cursive;
+    text-transform: capitalize;
+
+}
+
+
+
+.status option:nth-of-type(2) {
+    color: orange;
+}
+
+.status option:nth-of-type(3) {
+    color: rebeccapurple;
+}
+
+.status option:nth-of-type(4) {
+    color: rgba(236, 44, 44, 0.815)
+}
+
+.status option:nth-of-type(5) {
+    color: rgba(93, 248, 93, 0.774);
+}
+
+/* status */
+
+
+
+
+/* submit part  */
+
+form .submit_part {
+    margin-top: 12px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+form .submit_part input {
+    padding: 8px 16px;
+    border-radius: 6px;
+    height: 36px;
+    border: none;
+    outline: none;
+    background-color: #22C55E;
+    color: #fff;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 15px;
+    line-height: 20px;
+    opacity: 1;
+    flex: 2;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+form .submit_part input:hover {
+    filter: brightness(0.9);
+}
+
+form .submit_part button {
+    padding: 8px 16px;
+    border-radius: 6px;
+    height: 36px;
+    border: none;
+    outline: none;
+    text-transform: capitalize;
+    font-weight: 500;
+    font-size: 14px;
+    line-height: 20px;
+    background-color: rgba(233, 38, 38, 0.825);
+    color: #fff;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+form .submit_part button:hover {
+    filter: brightness(0.9);
+}
+
+
+
+
+/* submit part  */
+
+
+
+/* overlay */
+
+.overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.4);
+    display: none;
+    /* transition: 0.4s */
+}
+
+.overlay.show {
+    display: block;
+}
+
+/* overlay */
+
+
+
+
+.taskAdded {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    padding: 12px 20px;
+    width: 400px;
+    height: 70px;
+    border-radius: 8px;
+    text-transform: capitalize;
+    box-shadow: rgba(99, 99, 99, 0.2) 0px 2px 8px 0px;
+    box-shadow: rgba(50, 50, 93, 0.25) 0px 6px 12px -2px, rgba(0, 0, 0, 0.3) 0px 3px 7px -3px;
+    position: fixed;
+    right: 20px;
+    top: 150%;
+    transition: 0.5s;
+}
+
+.taskAdded h1 {
+    line-height: 25px;
+    font-weight: 500;
+}
+
+.taskAdded i {
+    font-size: 20px;
+    color: #22C55E;
+    transition: 0.5s;
+
+}
+
+.taskAdded.active {
+    top: 88%;
+}
+
+.taskAdded.active i {
+    transform: rotate(360deg);
+
+}
+
+
+
+
+/* end main add  */

@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- font aosome lib -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font aosome lib -->
+
+    <!-- google fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap" rel="stylesheet">
+    <!-- google fonts -->
+
+    <link rel="stylesheet" href="css/style.css">
+    <title>To-Do-list</title>
+</head>
+
+<body>
+
+    <main><!-- 
+            as a cont for all content (aside && hero)..
+        -->
+        <aside>
+            <div class="container">
+
+                <div class="header">
+                    <h1>myday web</h1>
+                </div><!--header-->
+
+                <ul>
+                    <li>
+                        <div class="Home asideElemnt">
+                            <i class="fa-regular fa-house"></i>
+                            <span>my day</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="important asideElemnt">
+                            <i class="fa-regular fa-star "></i>
+                            <span>important</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="planned asideElemnt">
+                            <i class="fa-regular fa-calendar"></i>
+                            <span>planned</span>
+                        </div>
+                    </li>
+                    <li>
+                        <div class="allTasks asideElemnt">
+                            <i class="fa-regular fa-calendar-check"></i>
+                            <span>all tasks</span>
+                        </div>
+                    </li>
+                </ul>
+
+            </div><!--container-->
+        </aside>
+
+        <section id="HomeSection">
+            <div class="container containerSections">
+                <nav>
+                    <div class="left_nav">
+                        <i class="fa-regular fa-sun"></i>
+                        <div>
+                            <h3>my day</h3>
+                            <p>tuesday , 7 october</p>
+                        </div>
+                    </div><!--left_nav-->
+                    <div class="right_nav" onclick="HideShowForm()">
+                        <i class="fa-solid fa-plus"></i>
+                        <button id="addTask">add tasks</button>
+                    </div>
+                </nav>
+                <div class="progress_rate">
+                    <div class="today_progress">
+                        <p>today's progress</p>
+                        <p class="progText"></p>
+                    </div><!--today_progress-->
+                    <div >
+                        <div class="progress_bar"></div>
+                    </div>
+                </div><!--progress_rate-->
+                <div class="main_tasks">
+
+                </div><!--main_tasks-->
+            </div><!--container-->
+        </section>
+
+        <section id="importantSection">
+            <div class="container containerSections" >
+                <nav>
+                    <div class="left_nav">
+                        <i class="fa-regular fa-star"></i>
+                        <div>
+                            <h3>important</h3>
+                            <p>tuesday , 7 october</p>
+                        </div>
+                    </div><!--left_nav-->
+                    <div class="right_nav" onclick="HideShowForm()">
+                        <i class="fa-solid fa-plus"></i>
+                        <button id="addTask"  >add tasks</button>
+                    </div>
+                </nav>
+                <div class="progress_rate">
+                    <div class="today_progress">
+                        <p>today's progress</p>
+                        <p > </p>
+                    </div><!--today_progress-->
+                    <div></div>
+                </div><!--progress_rate-->
+                <div class="main_tasks Important_tasks">
+
+
+                </div><!--main_tasks-->
+            </div><!--container-->
+        </section>
+
+        <section id="planned">
+            <div class="container containerSections">
+                <nav>
+                    <div class="left_nav">
+                        <i class="fa-regular fa-sun"></i>
+                        <div>
+                            <h3>planned</h3>
+                            <p>tuesday , 7 october</p>
+                        </div>
+                    </div><!--left_nav-->
+                    <div class="right_nav" onclick="HideShowForm()">
+                        <i class="fa-solid fa-plus"></i>
+                        <button id="addTask">add tasks</button>
+                    </div>
+                </nav>
+                <div class="progress_rate">
+                    <div class="today_progress">
+                        <p>today's progress</p>
+                        <p>1 of 2 completed </p>
+                    </div><!--today_progress-->
+                    <div></div>
+                </div><!--progress_rate-->
+                <div class="main_tasks">
+    
+    
+                </div><!--main_tasks-->
+            </div><!--container-->
+        </section>
+
+        <section id="AllTasks" >
+            <div class="container containerSections">
+                <nav>
+                    <div class="left_nav">
+                        <i class="fa-regular fa-sun"></i>
+                        <div>
+                            <h3>allTasks</h3>
+                            <p>tuesday , 7 october</p>
+                        </div>
+                    </div><!--left_nav-->
+                    <div class="right_nav" onclick="HideShowForm()">
+                        <i class="fa-solid fa-plus"></i>
+                        <button id="addTask">add tasks</button>
+                    </div>
+                </nav>
+                <div class="progress_rate">
+                    <div class="today_progress">
+                        <p>today's progress</p>
+                        <p>1 of 2 completed </p>
+                    </div><!--today_progress-->
+                    <div></div>
+                </div><!--progress_rate-->
+                <div class="main_tasks All">
+                    
+                </div><!--main_tasks-->
+            </div><!--container-->
+        </section>
+
+    </main>
+
+
+    <!-- start add container -->
+
+    <div class="all_content">
+        <main>
+            <div class="header">
+                <div>
+                    <h1>add new task</h1>
+                    <i class="fa-solid fa-xmark" onclick="showHideForm()"></i>
+                </div>
+                <p>Create a new task with details like priority, tags, and due date</p>
+            </div><!--header-->
+
+            <form>
+                <div class="main_content">
+                    <div class="title">
+                        <div>
+                            <p>title</p>
+                            <i class="fa-solid fa-circle-exclamation"></i>
+                        </div>
+                        <input type="text" class="titleName"  placeholder="what do you want to do?">
+                        <p>Press Enter to add, Shift+Enter to add and stay open</p>
+                    </div><!--title -->
+
+                    <div class="description">
+                        <p >description</p>
+                        <input type="text" id="description" placeholder="add more detils">
+                    </div><!--description -->
+
+                    <div class="date">
+                        <p>due date</p>
+                        <input  class="createdAt"   type="date">
+                        <p>Pick a date or choose Today / Tomorrow</p>
+                    </div><!--date -->
+
+                    <div class="priority">
+                        <p>priority</p>
+                        <div class="prioriteis_btns">
+
+                            <button type="button" data-priority="low" class="priority-option">low</button>
+                            <button type="button" data-priority="med" class="priority-option">med</button>
+                            <button type="button" data-priority="heigh" class="priority-option">heigh</button>
+
+                        </div><!--prioriteis_radios-->
+                    </div><!--priority -->
+
+                    <div class="status">
+                        <p>status</p>
+                        <div>
+                            <select name="status" >
+                                <option value="to do">to do</option>
+                                <option value="in progg">in progg</option>
+                                <option value="under review">under review</option>
+                                <option value="blocked">blocked</option>
+                                <option value="completed">completed</option>
+                            </select>
+                        </div>
+                    </div><!--status -->
+                
+                </div><!--main_content-->
+
+                <div class="submit_part">
+                    <input type="submit" id="submit" value="submit">
+                    <button id="cansel" onclick="showHideForm()" type="button">canCel</button>
+                </div><!--submit_part-->
+            </form>
+        </main>
+    </div>
+
+    
+    <!-- overlay laYer -->
+    <div class="overlay"></div>
+    <!-- overlay laYer -->
+
+    <div class="taskAdded">
+        <h3>Task Was added seccessfully </h3>
+        <i class="fa-solid fa-circle-check"></i>
+    </div>
+    
+
+    <!-- end add container -->
+     
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
